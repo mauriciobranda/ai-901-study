@@ -2,8 +2,6 @@
 
 My study notes for the **Microsoft Certified: Azure AI Fundamentals** certification (exam **AI-901**), passed with **900/1000** in December 2026.
 
-[View credential](https://learn.microsoft.com/en-us/users/maurciomodestotoscanbrandalise-7230/credentials/certification/azure-ai-fundamentals)
-
 ## What's in this repo
 
 | File | What it is |
